@@ -1,0 +1,1 @@
+import{Gn as e,Hn as t,bn as n,wn as r,zn as i}from"./index-B6CXoeIq.js";import{n as a,t as o}from"./QLayout-gkLK6FlK.js";import{t as s}from"./_plugin-vue_export-helper-BDNMzG2s.js";var c=s({},[[`render`,function(s,c){let l=t(`router-view`);return i(),n(o,{view:`lHh Lpr lFf`},{default:e(()=>[r(a,null,{default:e(()=>[r(l)]),_:1})]),_:1})}]]);export{c as default};
